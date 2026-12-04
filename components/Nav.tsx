@@ -75,7 +75,7 @@ export default function Nav({ tone = "light" }: { tone?: "dark" | "light" }) {
           <Link href="/" onClick={() => setOpen(false)} aria-label="Home" className="flex items-center gap-2.5 font-display text-base font-bold tracking-[-0.02em]">
             <LogoMark className="size-8" />
             <span className="hidden sm:inline">
-              {profile.firstName} {profile.lastName}
+              WebPhoenix
             </span>
           </Link>
 
