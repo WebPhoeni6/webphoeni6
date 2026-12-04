@@ -14,5 +14,7 @@ data/uploads
 
 # Files prepared for uploading to Behance
 behance-pack/
-
 *.tsbuildinfo
+
+# Full-quality poster files for local testing of the shop
+private-files/
